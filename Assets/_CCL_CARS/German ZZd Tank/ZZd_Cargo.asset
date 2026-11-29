@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -80308, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: ZZd_Cargo
+  m_EditorClassIdentifier: 
+  Entries:
+  - CargoId: Alcohol
+    AmountPerCar: 0.7826087
+    OverrideLoadedIcon: 0
+    LoadedIcon: {fileID: 0}
+    Models: []
+  - CargoId: Methane
+    AmountPerCar: 0.36956522
+    OverrideLoadedIcon: 0
+    LoadedIcon: {fileID: 0}
+    Models: []
+  - CargoId: Ammonia
+    AmountPerCar: 0.72
+    OverrideLoadedIcon: 0
+    LoadedIcon: {fileID: 0}
+    Models: []
+  - CargoId: SodiumHydroxide
+    AmountPerCar: 0.7826087
+    OverrideLoadedIcon: 0
+    LoadedIcon: {fileID: 0}
+    Models: []
+  _json: '[{"AmountPerCar":0.7826087,"CargoId":"Alcohol","OverrideLoadedIcon":false},{"AmountPerCar":0.3695652,"CargoId":"Methane","OverrideLoadedIcon":false},{"AmountPerCar":0.72,"CargoId":"Ammonia","OverrideLoadedIcon":false},{"AmountPerCar":0.7826087,"CargoId":"SodiumHydroxide","OverrideLoadedIcon":false}]'
+  _sprite:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _models: []
+  _counts: 00000000000000000000000000000000
+  _buttons: 0
